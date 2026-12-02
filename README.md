@@ -10,11 +10,11 @@ Now I build rules and skills that make AI coding agents reliable (dev-rules, dev
 
 #### Projects
 
-[**dev-skills**](https://github.com/sungurerdim/dev-skills) - 32 skills for AI coding agents, with quality gates.
+[**dev-skills**](https://github.com/sungurerdim/dev-skills) - 4 skills for AI coding agents: project audit, quality gate, AI-dev setup, sourced research.
 
 [**dev-rules**](https://github.com/sungurerdim/dev-rules) - One rules file that stops common AI coding mistakes.
 
-On one benchmark task, AI coding agents passed 0 of 10 runs without rules and 10 of 10 with dev-skills when told to use them. The samples are small. dev-rules and dev-skills (32 skills with quality gates) are open source (MIT). I wrote and measured both, and I use them in my own daily work.
+On one benchmark task, AI coding agents passed 0 of 10 runs without rules and 10 of 10 with dev-skills when told to use them. The samples are small. dev-rules and dev-skills are open source (MIT). I wrote and measured both, and I use them in my own daily work.
 
 [**dizgin**](https://github.com/sungurerdim/dizgin) - Container-free sandbox for AI coding tools, written in Go. In development.
 
